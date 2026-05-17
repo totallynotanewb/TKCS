@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Explicitly targets modern .NET 8 for Windows desktop applications -->
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    
+    <!-- Package Details that populate on NuGet.org -->
+    <PackageId>TKCS</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>YourName</Authors>
+    <Company>TKCS Engine Framework</Company>
+    <Description>A clean, lightweight object-oriented wrapper for Windows Forms that mirrors classic Python Tkinter layout design syntax.</Description>
+    <PackageTags>tkinter;gui;winforms;layout;ui;wrapper;toolkit</PackageTags>
+    <RepositoryUrl>https://github.com</RepositoryUrl>
+    
+    <!-- Automation Flag -->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+</Project>
